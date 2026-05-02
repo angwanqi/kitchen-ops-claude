@@ -1,0 +1,28 @@
+[project]
+name = "kitchen-ops-demo"
+version = "0.1.0"
+description = "Multi-agent demo for kitchen operations - LangGraph + Claude + Gemini + Streamlit"
+requires-python = ">=3.11"
+dependencies = [
+    "langgraph>=0.2.50",
+    "langgraph-checkpoint-sqlite>=2.0.0",
+    "langchain-core>=0.3.0",
+    "langchain-google-vertexai>=2.0.0",
+    "anthropic[vertex]>=0.40.0",
+    "streamlit>=1.40",
+    "sqlmodel>=0.0.22",
+    "python-dotenv>=1.0",
+    "faker>=30",
+    "numpy>=2.0",
+    "pillow>=11.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[build-system]
+requires = ["setuptools>=64", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+include = ["kitchen_ops*", "data*"]

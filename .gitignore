@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+data/kitchen_ops.db
+data/kitchen_ops.db-shm
+data/kitchen_ops.db-wal
+*.egg-info/
+.pytest_cache/
+.streamlit/
+.claude/
+
